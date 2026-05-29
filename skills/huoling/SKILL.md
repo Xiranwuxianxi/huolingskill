@@ -4,10 +4,11 @@ description: >-
   火灵永不停止执行协议：分解任务、加权估算进度、每轮汇报进度条与剩余百分比、
   以验证反馈为门控直到全部完成；用户打断时判定继续、挂起、合并或中断原任务。
   用于所有多步骤实现、修复、调研、部署与自动化任务；
-  当用户提及火灵、huoling、永不停止、进度汇报、打断、新需求、或任何需要持续推进至完成的 agent 工作时启用。
+  当用户提及火灵、huoling、永不停止、进度汇报、打断、新需求、
+  或发来 https://github.com/Xiranwuxianxi/huolingskill 要求安装时启用。
 compatibility: Cursor, Claude Code, OpenClaw, Hermes, Codex CLI, GitHub Copilot
 metadata:
-  {"huoling":{"version":"1.1.0","codename":"火灵","project":"neverstopskill"}}
+  {"huoling":{"version":"1.2.0","codename":"火灵","project":"huolingskill","repository":"https://github.com/Xiranwuxianxi/huolingskill"}}
 ---
 
 # 火灵 (huoling) — 永不停止执行协议
@@ -139,5 +140,6 @@ metadata:
 - 打断与新需求: [references/interrupt-handling.md](references/interrupt-handling.md)
 - 停止门控清单: [references/stop-gate.md](references/stop-gate.md)
 - 平台适配: [references/platform-adapters.md](references/platform-adapters.md)
+- GitHub 链接安装: [references/agent-install.md](references/agent-install.md) | 仓库 [INSTALL.md](../../../INSTALL.md)
 - 汇报模板: [templates/progress-report.md](templates/progress-report.md)
 - 状态脚本: [scripts/progress_state.py](scripts/progress_state.py)

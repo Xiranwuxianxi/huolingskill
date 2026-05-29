@@ -1,5 +1,7 @@
 # 火灵 (huoling) — 永不停止 Agent Skill
 
+**GitHub**: https://github.com/Xiranwuxianxi/huolingskill
+
 项目代号：**火灵**。跨平台 Agent Skill，让智能体持续推进任务直至全部完成，每步须有验证反馈，每轮汇报真实进度条与剩余百分比。
 
 遵循 [Agent Skills 开放标准](https://agentskills.io/home)，适配 Cursor、Claude Code、OpenClaw、Hermes、Codex CLI、GitHub Copilot 等。
@@ -13,7 +15,30 @@
 
 ## 快速安装
 
-### 一键安装（当前项目）
+### 给 Agent：从 GitHub 链接自动安装
+
+用户发来本仓库 GitHub 链接时，Agent 应**自动执行安装**（详见 [INSTALL.md](INSTALL.md)）：
+
+```bash
+# 标准方式（推荐）
+npx skills add Xiranwuxianxi/huolingskill --skill huoling -y --all
+```
+
+```bash
+# 完整 URL
+npx skills add https://github.com/Xiranwuxianxi/huolingskill --skill huoling -y --all
+```
+
+```bash
+# 远程一键安装（无需 clone）
+curl -fsSL https://raw.githubusercontent.com/Xiranwuxianxi/huolingskill/main/install-from-url.sh | bash -s -- https://github.com/Xiranwuxianxi/huolingskill
+```
+
+安装后验证：`.cursor/skills/huoling/SKILL.md` 或 `.agents/skills/huoling/SKILL.md` 存在。
+
+> 给 Agent 一句话：`请从这个仓库安装火灵 Skill：https://github.com/Xiranwuxianxi/huolingskill`
+
+### 一键安装（本地已有仓库）
 
 ```powershell
 # Windows
